@@ -6,6 +6,12 @@
       "runtimeExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
       "runtimeArgs": ["--prefix", "C:\\Users\\stepc\\Desktop\\lending", "run", "dev"],
       "port": 5173
+    },
+    {
+      "name": "akvalife-next",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+      "runtimeArgs": ["--prefix", "C:\\Users\\stepc\\Desktop\\lending\\akvalife-next", "run", "dev"],
+      "port": 3000
     }
   ]
 }

@@ -11,6 +11,7 @@ import {
   DropletIcon,
   ArrowIcon,
 } from './icons.jsx'
+import DisplayCards from './components/DisplayCards.jsx'
 
 // Links from linktr.ee/AkvaLife + the full channel set provided by the owner.
 const LINKS = [
@@ -189,8 +190,24 @@ export default function App() {
           </p>
         </header>
 
+        {/* ---------- Water types showcase (21st.dev Display Cards) ---------- */}
+        <section className="mt-12">
+          <h2
+            className="rise text-center font-display text-sm font-semibold uppercase tracking-[0.2em] text-cyan-200/70"
+            style={{ animationDelay: '0.15s' }}
+          >
+            Вода под любую задачу
+          </h2>
+          <div
+            className="rise mt-8 flex min-h-[260px] origin-top scale-[0.72] items-start justify-center sm:scale-90"
+            style={{ animationDelay: '0.25s' }}
+          >
+            <DisplayCards />
+          </div>
+        </section>
+
         {/* ---------- Links ---------- */}
-        <nav className="mt-10 flex flex-col gap-3.5">
+        <nav className="mt-6 flex flex-col gap-3.5">
           {LINKS.map((link, i) => (
             <LinkButton key={link.url} link={link} index={i} />
           ))}
