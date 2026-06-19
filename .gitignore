@@ -1,0 +1,11 @@
+node_modules
+dist
+.vercel
+
+# previous attempts (not part of this project)
+/akvalife-next
+/akvalife-premium-homepage-main
+.DS_Store
+*.local
+.env
+.env.*

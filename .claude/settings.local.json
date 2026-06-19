@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "PowerShell(gh --version 2>$null)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "PowerShell($gh = \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\"; & $gh auth status 2>&1)",
+      "mcp__Claude_Preview__preview_start",
+      "PowerShell(\\(Get-Command python.exe\\).Source)",
+      "Bash(curl -sL -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0 Safari/537.36\" \"https://linktr.ee/AkvaLife\" -o /tmp/akva.html)",
+      "Read(//tmp/**)",
+      "Bash(python3 -c ' *)",
+      "Bash(node -e ' *)",
+      "Bash(npm -v)",
+      "mcp__magic__logo_search",
+      "Bash(npm install *)",
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(curl -s http://localhost:5173/src/main.jsx)",
+      "Bash(curl -sv http://127.0.0.1:5173/)",
+      "Bash(curl -s http://[::1]:5173/)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(curl -si \"http://[::1]:5173/\")",
+      "Bash(gh --version)",
+      "Bash(vercel --version)",
+      "Bash(git --version)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
